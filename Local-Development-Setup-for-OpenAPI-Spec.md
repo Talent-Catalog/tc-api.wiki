@@ -1,5 +1,3 @@
-# Local Development Setup for OpenAPI Spec Dependency
-
 The TC API artefact (which contains the generated models and API controllers) is published to Maven Central and imported as a dependency in the service project (this project). This means that, under normal circumstances, there's no need to build the artefact locally—the service automatically picks up the released version. However, for local iterative development and testing of API spec changes, we use a SNAPSHOT version published to our local Maven repository.
 
 ## Workflow

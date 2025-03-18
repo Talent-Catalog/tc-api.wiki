@@ -20,9 +20,10 @@ When actively developing the API spec and making iterative changes, you might wa
 
 1. **Publish to Local Maven Repository:** In the API _specification_ project, set the version to a SNAPSHOT (e.g., `1.0.2-SNAPSHOT`) and run:
    ```bash
+   ./gradlew openApiGenerate
    ./gradlew publishToMavenLocal
    ```
-   This command publishes the updated artifact to your local Maven repository (typically located at `~/.m2/repository`).
+   These commands generate the OpenAPI models and controllers, and then builds and publishes the snapshot artefact to your local Maven repository (typically located at `~/.m2/repository`).
 
 2. **Configure the Service Project:**  
    Add `mavenLocal()` as a repository in your service project’s `build.gradle` file:

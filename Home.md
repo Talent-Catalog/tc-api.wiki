@@ -1,2 +1,2 @@
-[[Working with the OpenAPI]]
-[[Release]]
+* [[Working with the OpenAPI]]
+* [[Release]]
